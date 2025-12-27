@@ -1,0 +1,9 @@
+CREATE TABLE `subject` (
+`SUBJ_CODE` varchar(30) NOT NULL,
+`SUBJ_DESCRIPTION` varchar(255) NOT NULL,
+`UNIT` double NOT NULL,
+`PRE_REQUISITE` varchar(30) NOT NULL DEFAULT ‘None’,
+`COURSE_ID` int(11) NOT NULL,
+`AY` varchar(30) NOT NULL,
+`SEMESTER` varchar(20) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
